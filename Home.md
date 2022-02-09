@@ -1,0 +1,1 @@
+`    private static final int LOG_LEVEL_VERBOSE = 20;`
