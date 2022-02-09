@@ -1,1 +1,1 @@
-```java    private static final int LOG_LEVEL_VERBOSE = 20;`
+`   private static final int = 20;`
